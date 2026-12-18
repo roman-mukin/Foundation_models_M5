@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# downloaded data and cached forecasts are recreated by the notebook
+data/
+cache/
+runs/
+*.egg-info/
+graphical_abstract.py

@@ -1,0 +1,20 @@
+# Dependencies of m5_beyond_the_leaderboard.ipynb.
+# Tested with Python 3.12 and the versions in brackets.
+
+# Tables, arrays and figures
+numpy>=2.0                 # [2.5.5]   scoring and bootstrap
+pandas>=2.2                # [2.3.3]   tables
+pyarrow>=15                # [26.0.1]  parquet files for the forecast cache
+matplotlib>=3.8            # [3.11.2]  figures
+
+# Forecasting
+datasetsforecast>=1.0      # [1.1.0]   Nixtla: downloads and loads M5
+statsforecast>=2.0         # [2.1.1]   Nixtla: test windows and the seasonal-naive baseline
+chronos-forecasting>=3.0   # [3.0.0]   Amazon: Chronos-3
+timesfm[torch]>=3.0.2      # [3.0.2]   Google: TimesFM 3.0
+timesfm[mlx]>=3.0.2; sys_platform == "darwin" and platform_machine == "arm64"   # TimesFM on Apple silicon GPUs
+torch                      # [2.16.0]  runs the models; the notebook uses it to look for a CUDA GPU
+transformers               # [5.27.1]  used by Chronos-3; the notebook turns off its progress bar
+
+# Running the notebook
+jupyter                    # [1.1.1]
